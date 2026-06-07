@@ -1,0 +1,691 @@
+[gd_scene load_steps=94 format=2]
+
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (14).png" type="Texture" id=1]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (15).png" type="Texture" id=2]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (7).png" type="Texture" id=3]
+[ext_resource path="res://Scripts/Player.gd" type="Script" id=4]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (16).png" type="Texture" id=5]
+[ext_resource path="res://Sprites/Tile/png/Objects/ArrowSign.png" type="Texture" id=6]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Bone (1).png" type="Texture" id=7]
+[ext_resource path="res://Sprites/Tile/png/Objects/Crate.png" type="Texture" id=8]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (8).png" type="Texture" id=9]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (9).png" type="Texture" id=10]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (3).png" type="Texture" id=11]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (6).png" type="Texture" id=12]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (6).png" type="Texture" id=13]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (5).png" type="Texture" id=14]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (1).png" type="Texture" id=15]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (10).png" type="Texture" id=16]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (5).png" type="Texture" id=17]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (1).png" type="Texture" id=18]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (7).png" type="Texture" id=19]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (10).png" type="Texture" id=20]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (4).png" type="Texture" id=21]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (4).png" type="Texture" id=22]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (9).png" type="Texture" id=23]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (2).png" type="Texture" id=24]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (3).png" type="Texture" id=25]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Jump/Jump (8).png" type="Texture" id=26]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Idle/Idle (2).png" type="Texture" id=27]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (6).png" type="Texture" id=28]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (9).png" type="Texture" id=29]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (8).png" type="Texture" id=30]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (10).png" type="Texture" id=31]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (4).png" type="Texture" id=32]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (5).png" type="Texture" id=33]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (7).png" type="Texture" id=34]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (3).png" type="Texture" id=35]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (2).png" type="Texture" id=36]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Run/Run (1).png" type="Texture" id=37]
+[ext_resource path="res://Sprites/Tile/png/Objects/Tree.png" type="Texture" id=38]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Bone (3).png" type="Texture" id=39]
+[ext_resource path="res://Sprites/Tile/png/BG.png" type="Texture" id=40]
+[ext_resource path="res://Sprites/UI/interface-menu-pixel-buttons-retro-260nw-2657861859(1).png" type="Texture" id=41]
+[ext_resource path="res://Sprites/UI/image(1).png" type="Texture" id=42]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (5).png" type="Texture" id=43]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (3).png" type="Texture" id=44]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (8).png" type="Texture" id=45]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (4).png" type="Texture" id=46]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (1).png" type="Texture" id=47]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (7).png" type="Texture" id=48]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (9).png" type="Texture" id=49]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (2).png" type="Texture" id=50]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (6).png" type="Texture" id=51]
+[ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (10).png" type="Texture" id=52]
+[ext_resource path="res://Sprites/UI/file_000000006bb87243930432a1efd1554a(2).png" type="Texture" id=53]
+[ext_resource path="res://Sprites/UI/file_000000006bb87243930432a1efd1554a(1).png" type="Texture" id=54]
+[ext_resource path="res://MiniZombiesBoy.tscn" type="PackedScene" id=55]
+[ext_resource path="res://Sprites/UI/lifebars/lifebar_pleine.png" type="Texture" id=56]
+[ext_resource path="res://Sprites/UI/lifebars/lifebar_vide.png" type="Texture" id=57]
+[ext_resource path="res://Scripts/Lifebar.gd" type="Script" id=58]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (5).png" type="Texture" id=59]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (9).png" type="Texture" id=60]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (7).png" type="Texture" id=61]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (4).png" type="Texture" id=62]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (6).png" type="Texture" id=63]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (11).png" type="Texture" id=64]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (3).png" type="Texture" id=65]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (2).png" type="Texture" id=66]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (10).png" type="Texture" id=67]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (8).png" type="Texture" id=68]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (13).png" type="Texture" id=69]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (12).png" type="Texture" id=70]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Tile (1).png" type="Texture" id=71]
+[ext_resource path="res://Sprites/Tile/png/Tiles/Bone (2).png" type="Texture" id=72]
+
+[sub_resource type="SpriteFrames" id=4]
+animations = [ {
+"frames": [ ExtResource( 47 ), ExtResource( 50 ), ExtResource( 44 ), ExtResource( 46 ), ExtResource( 43 ), ExtResource( 51 ), ExtResource( 48 ), ExtResource( 45 ), ExtResource( 49 ), ExtResource( 52 ) ],
+"loop": false,
+"name": "Attack",
+"speed": 10.0
+}, {
+"frames": [ ExtResource( 15 ), ExtResource( 27 ), ExtResource( 11 ), ExtResource( 22 ), ExtResource( 14 ), ExtResource( 13 ), ExtResource( 3 ), ExtResource( 9 ), ExtResource( 10 ), ExtResource( 20 ) ],
+"loop": true,
+"name": "Idle",
+"speed": 5.0
+}, {
+"frames": [ ExtResource( 18 ), ExtResource( 24 ), ExtResource( 25 ), ExtResource( 21 ), ExtResource( 17 ), ExtResource( 12 ), ExtResource( 19 ), ExtResource( 26 ), ExtResource( 23 ), ExtResource( 16 ) ],
+"loop": false,
+"name": "Jump",
+"speed": 10.0
+}, {
+"frames": [ ExtResource( 37 ), ExtResource( 36 ), ExtResource( 35 ), ExtResource( 32 ), ExtResource( 33 ), ExtResource( 28 ), ExtResource( 34 ), ExtResource( 29 ), ExtResource( 30 ), ExtResource( 31 ) ],
+"loop": true,
+"name": "Run",
+"speed": 10.0
+} ]
+
+[sub_resource type="RectangleShape2D" id=5]
+extents = Vector2( 8.62806, 9.60936 )
+
+[sub_resource type="ConvexPolygonShape2D" id=6]
+points = PoolVector2Array( 0, 0, 128, 0, 128, 128, 0, 128 )
+
+[sub_resource type="ConvexPolygonShape2D" id=7]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=8]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=9]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=10]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=11]
+points = PoolVector2Array( 0, 0, 128, 0, 128, 96, 64, 64, 0, 32 )
+
+[sub_resource type="ConvexPolygonShape2D" id=12]
+points = PoolVector2Array( 128, 96, 0, 96, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=13]
+points = PoolVector2Array( 0, 0, 128, 0, 128, 64, 128, 64, 64, 64, 32, 96, 0, 96 )
+
+[sub_resource type="ConvexPolygonShape2D" id=14]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=15]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=16]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=17]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=18]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=19]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=20]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="ConvexPolygonShape2D" id=21]
+points = PoolVector2Array( 128, 128, 0, 128, 0, 0, 128, 0 )
+
+[sub_resource type="TileSet" id=22]
+0/name = "Tile (1).png 0"
+0/texture = ExtResource( 71 )
+0/tex_offset = Vector2( 0, 0 )
+0/modulate = Color( 1, 1, 1, 1 )
+0/region = Rect2( 0, 0, 128, 128 )
+0/tile_mode = 0
+0/occluder_offset = Vector2( 0, 0 )
+0/navigation_offset = Vector2( 0, 0 )
+0/shape_offset = Vector2( 0, 0 )
+0/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+0/shape = SubResource( 6 )
+0/shape_one_way = false
+0/shape_one_way_margin = 1.0
+0/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 6 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+0/z_index = 0
+1/name = "Tile (2).png 1"
+1/texture = ExtResource( 66 )
+1/tex_offset = Vector2( 0, 0 )
+1/modulate = Color( 1, 1, 1, 1 )
+1/region = Rect2( 0, 0, 128, 128 )
+1/tile_mode = 0
+1/occluder_offset = Vector2( 0, 0 )
+1/navigation_offset = Vector2( 0, 0 )
+1/shape_offset = Vector2( 0, 0 )
+1/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+1/shape = SubResource( 7 )
+1/shape_one_way = false
+1/shape_one_way_margin = 1.0
+1/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 7 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+1/z_index = 0
+2/name = "Tile (3).png 2"
+2/texture = ExtResource( 65 )
+2/tex_offset = Vector2( 0, 0 )
+2/modulate = Color( 1, 1, 1, 1 )
+2/region = Rect2( 0, 0, 128, 128 )
+2/tile_mode = 0
+2/occluder_offset = Vector2( 0, 0 )
+2/navigation_offset = Vector2( 0, 0 )
+2/shape_offset = Vector2( 0, 0 )
+2/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+2/shape = SubResource( 14 )
+2/shape_one_way = false
+2/shape_one_way_margin = 1.0
+2/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 14 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+2/z_index = 0
+3/name = "Tile (4).png 3"
+3/texture = ExtResource( 62 )
+3/tex_offset = Vector2( 0, 0 )
+3/modulate = Color( 1, 1, 1, 1 )
+3/region = Rect2( 0, 0, 128, 128 )
+3/tile_mode = 0
+3/occluder_offset = Vector2( 0, 0 )
+3/navigation_offset = Vector2( 0, 0 )
+3/shape_offset = Vector2( 0, 0 )
+3/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+3/shape = SubResource( 15 )
+3/shape_one_way = false
+3/shape_one_way_margin = 1.0
+3/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 15 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+3/z_index = 0
+4/name = "Tile (5).png 4"
+4/texture = ExtResource( 59 )
+4/tex_offset = Vector2( 0, 0 )
+4/modulate = Color( 1, 1, 1, 1 )
+4/region = Rect2( 0, 0, 128, 128 )
+4/tile_mode = 0
+4/occluder_offset = Vector2( 0, 0 )
+4/navigation_offset = Vector2( 0, 0 )
+4/shape_offset = Vector2( 0, 0 )
+4/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+4/shape = SubResource( 16 )
+4/shape_one_way = false
+4/shape_one_way_margin = 1.0
+4/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 16 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+4/z_index = 0
+5/name = "Tile (6).png 5"
+5/texture = ExtResource( 63 )
+5/tex_offset = Vector2( 0, 0 )
+5/modulate = Color( 1, 1, 1, 1 )
+5/region = Rect2( 0, 0, 128, 128 )
+5/tile_mode = 0
+5/occluder_offset = Vector2( 0, 0 )
+5/navigation_offset = Vector2( 0, 0 )
+5/shape_offset = Vector2( 0, 0 )
+5/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+5/shape = SubResource( 17 )
+5/shape_one_way = false
+5/shape_one_way_margin = 1.0
+5/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 17 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+5/z_index = 0
+6/name = "Tile (7).png 6"
+6/texture = ExtResource( 61 )
+6/tex_offset = Vector2( 0, 0 )
+6/modulate = Color( 1, 1, 1, 1 )
+6/region = Rect2( 0, 0, 128, 128 )
+6/tile_mode = 0
+6/occluder_offset = Vector2( 0, 0 )
+6/navigation_offset = Vector2( 0, 0 )
+6/shape_offset = Vector2( 0, 0 )
+6/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+6/shape = SubResource( 18 )
+6/shape_one_way = false
+6/shape_one_way_margin = 1.0
+6/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 18 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+6/z_index = 0
+7/name = "Tile (8).png 7"
+7/texture = ExtResource( 68 )
+7/tex_offset = Vector2( 0, 0 )
+7/modulate = Color( 1, 1, 1, 1 )
+7/region = Rect2( 0, 0, 128, 128 )
+7/tile_mode = 0
+7/occluder_offset = Vector2( 0, 0 )
+7/navigation_offset = Vector2( 0, 0 )
+7/shape_offset = Vector2( 0, 0 )
+7/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+7/shape = SubResource( 19 )
+7/shape_one_way = false
+7/shape_one_way_margin = 1.0
+7/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 19 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+7/z_index = 0
+8/name = "Tile (9).png 8"
+8/texture = ExtResource( 60 )
+8/tex_offset = Vector2( 0, 0 )
+8/modulate = Color( 1, 1, 1, 1 )
+8/region = Rect2( 0, 0, 128, 128 )
+8/tile_mode = 0
+8/occluder_offset = Vector2( 0, 0 )
+8/navigation_offset = Vector2( 0, 0 )
+8/shape_offset = Vector2( 0, 0 )
+8/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+8/shape = SubResource( 20 )
+8/shape_one_way = false
+8/shape_one_way_margin = 1.0
+8/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 20 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+8/z_index = 0
+9/name = "Tile (10).png 9"
+9/texture = ExtResource( 67 )
+9/tex_offset = Vector2( 0, 0 )
+9/modulate = Color( 1, 1, 1, 1 )
+9/region = Rect2( 0, 0, 128, 128 )
+9/tile_mode = 0
+9/occluder_offset = Vector2( 0, 0 )
+9/navigation_offset = Vector2( 0, 0 )
+9/shape_offset = Vector2( 0, 0 )
+9/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+9/shape = SubResource( 21 )
+9/shape_one_way = false
+9/shape_one_way_margin = 1.0
+9/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 21 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+9/z_index = 0
+10/name = "Tile (11).png 10"
+10/texture = ExtResource( 64 )
+10/tex_offset = Vector2( 0, 0 )
+10/modulate = Color( 1, 1, 1, 1 )
+10/region = Rect2( 0, 0, 128, 128 )
+10/tile_mode = 0
+10/occluder_offset = Vector2( 0, 0 )
+10/navigation_offset = Vector2( 0, 0 )
+10/shape_offset = Vector2( 0, 0 )
+10/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+10/shape = SubResource( 8 )
+10/shape_one_way = false
+10/shape_one_way_margin = 1.0
+10/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 8 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+10/z_index = 0
+11/name = "Tile (12).png 11"
+11/texture = ExtResource( 70 )
+11/tex_offset = Vector2( 0, 0 )
+11/modulate = Color( 1, 1, 1, 1 )
+11/region = Rect2( 0, 0, 128, 128 )
+11/tile_mode = 0
+11/occluder_offset = Vector2( 0, 0 )
+11/navigation_offset = Vector2( 0, 0 )
+11/shape_offset = Vector2( 0, 0 )
+11/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+11/shape = SubResource( 9 )
+11/shape_one_way = false
+11/shape_one_way_margin = 1.0
+11/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 9 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+11/z_index = 0
+12/name = "Tile (13).png 12"
+12/texture = ExtResource( 69 )
+12/tex_offset = Vector2( 0, 0 )
+12/modulate = Color( 1, 1, 1, 1 )
+12/region = Rect2( 0, 0, 128, 128 )
+12/tile_mode = 0
+12/occluder_offset = Vector2( 0, 0 )
+12/navigation_offset = Vector2( 0, 0 )
+12/shape_offset = Vector2( 0, 0 )
+12/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+12/shape = SubResource( 10 )
+12/shape_one_way = false
+12/shape_one_way_margin = 1.0
+12/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 10 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+12/z_index = 0
+13/name = "Tile (14).png 13"
+13/texture = ExtResource( 1 )
+13/tex_offset = Vector2( 0, 0 )
+13/modulate = Color( 1, 1, 1, 1 )
+13/region = Rect2( 0, 0, 128, 96 )
+13/tile_mode = 0
+13/occluder_offset = Vector2( 0, 0 )
+13/navigation_offset = Vector2( 0, 0 )
+13/shape_offset = Vector2( 0, 0 )
+13/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+13/shape = SubResource( 11 )
+13/shape_one_way = false
+13/shape_one_way_margin = 1.0
+13/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 11 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+13/z_index = 0
+14/name = "Tile (15).png 14"
+14/texture = ExtResource( 2 )
+14/tex_offset = Vector2( 0, 0 )
+14/modulate = Color( 1, 1, 1, 1 )
+14/region = Rect2( 0, 0, 128, 96 )
+14/tile_mode = 0
+14/occluder_offset = Vector2( 0, 0 )
+14/navigation_offset = Vector2( 0, 0 )
+14/shape_offset = Vector2( 0, 0 )
+14/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+14/shape = SubResource( 12 )
+14/shape_one_way = false
+14/shape_one_way_margin = 1.0
+14/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 12 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+14/z_index = 0
+15/name = "Tile (16).png 15"
+15/texture = ExtResource( 5 )
+15/tex_offset = Vector2( 0, 0 )
+15/modulate = Color( 1, 1, 1, 1 )
+15/region = Rect2( 0, 0, 128, 96 )
+15/tile_mode = 0
+15/occluder_offset = Vector2( 0, 0 )
+15/navigation_offset = Vector2( 0, 0 )
+15/shape_offset = Vector2( 0, 0 )
+15/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+15/shape = SubResource( 13 )
+15/shape_one_way = false
+15/shape_one_way_margin = 1.0
+15/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 13 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+15/z_index = 0
+
+[sub_resource type="ConvexPolygonShape2D" id=26]
+points = PoolVector2Array( 0, 0, 96, 0, 96, 96, 0, 96 )
+
+[sub_resource type="TileSet" id=25]
+0/name = "ArrowSign.png 0"
+0/texture = ExtResource( 6 )
+0/tex_offset = Vector2( 0, 0 )
+0/modulate = Color( 1, 1, 1, 1 )
+0/region = Rect2( 0, 0, 96, 96 )
+0/tile_mode = 0
+0/occluder_offset = Vector2( 0, 0 )
+0/navigation_offset = Vector2( 0, 0 )
+0/shape_offset = Vector2( 0, 0 )
+0/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+0/shape_one_way = false
+0/shape_one_way_margin = 0.0
+0/shapes = [  ]
+0/z_index = 0
+2/name = "Tree.png 2"
+2/texture = ExtResource( 38 )
+2/tex_offset = Vector2( 0, 0 )
+2/modulate = Color( 1, 1, 1, 1 )
+2/region = Rect2( 0, 32, 288, 192 )
+2/tile_mode = 0
+2/occluder_offset = Vector2( 0, 0 )
+2/navigation_offset = Vector2( 0, 0 )
+2/shape_offset = Vector2( 0, 0 )
+2/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+2/shape_one_way = false
+2/shape_one_way_margin = 0.0
+2/shapes = [  ]
+2/z_index = 0
+3/name = "Bone (1).png 3"
+3/texture = ExtResource( 7 )
+3/tex_offset = Vector2( 0, 0 )
+3/modulate = Color( 1, 1, 1, 1 )
+3/region = Rect2( 0, -32, 128, 160 )
+3/tile_mode = 0
+3/occluder_offset = Vector2( 0, 0 )
+3/navigation_offset = Vector2( 0, 0 )
+3/shape_offset = Vector2( 0, 0 )
+3/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+3/shape_one_way = false
+3/shape_one_way_margin = 0.0
+3/shapes = [  ]
+3/z_index = 0
+4/name = "Bone (2).png 4"
+4/texture = ExtResource( 72 )
+4/tex_offset = Vector2( 0, 0 )
+4/modulate = Color( 1, 1, 1, 1 )
+4/region = Rect2( 0, 0, 128, 128 )
+4/tile_mode = 0
+4/occluder_offset = Vector2( 0, 0 )
+4/navigation_offset = Vector2( 0, 0 )
+4/shape_offset = Vector2( 0, 0 )
+4/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+4/shape_one_way = false
+4/shape_one_way_margin = 0.0
+4/shapes = [  ]
+4/z_index = 0
+5/name = "Bone (3).png 5"
+5/texture = ExtResource( 39 )
+5/tex_offset = Vector2( 0, 0 )
+5/modulate = Color( 1, 1, 1, 1 )
+5/region = Rect2( 0, 0, 128, 128 )
+5/tile_mode = 0
+5/occluder_offset = Vector2( 0, 0 )
+5/navigation_offset = Vector2( 0, 0 )
+5/shape_offset = Vector2( 0, 0 )
+5/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+5/shape_one_way = false
+5/shape_one_way_margin = 0.0
+5/shapes = [  ]
+5/z_index = 0
+6/name = "Crate.png 6"
+6/texture = ExtResource( 8 )
+6/tex_offset = Vector2( 0, 0 )
+6/modulate = Color( 1, 1, 1, 1 )
+6/region = Rect2( 0, 0, 128, 128 )
+6/tile_mode = 0
+6/occluder_offset = Vector2( 0, 0 )
+6/navigation_offset = Vector2( 0, 0 )
+6/shape_offset = Vector2( 0, 0 )
+6/shape_transform = Transform2D( 1, 0, 0, 1, 0, 0 )
+6/shape = SubResource( 26 )
+6/shape_one_way = false
+6/shape_one_way_margin = 1.0
+6/shapes = [ {
+"autotile_coord": Vector2( 0, 0 ),
+"one_way": false,
+"one_way_margin": 1.0,
+"shape": SubResource( 26 ),
+"shape_transform": Transform2D( 1, 0, 0, 1, 0, 0 )
+} ]
+6/z_index = 0
+
+[node name="Game" type="Node2D"]
+
+[node name="Player" type="KinematicBody2D" parent="." groups=["Death"]]
+position = Vector2( 141, 420 )
+z_index = 1
+script = ExtResource( 4 )
+
+[node name="Sprite" type="AnimatedSprite" parent="Player" groups=["Death"]]
+position = Vector2( 0.145752, -0.00134277 )
+scale = Vector2( 0.303352, 0.290783 )
+frames = SubResource( 4 )
+animation = "Idle"
+playing = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2( -14.2551, 4.76218 )
+scale = Vector2( 4.16013, 8.65465 )
+shape = SubResource( 5 )
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+position = Vector2( -3.77551, 0 )
+offset = Vector2( 300, 0 )
+current = true
+limit_left = -500
+limit_bottom = 10000
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player"]
+layer = -6
+
+[node name="Sprite" type="Sprite" parent="Player/CanvasLayer"]
+position = Vector2( 506.5, 338 )
+scale = Vector2( 0.5735, 0.614173 )
+z_index = -24
+texture = ExtResource( 40 )
+
+[node name="CanvasLayer3" type="CanvasLayer" parent="Player"]
+layer = 10
+
+[node name="Lifebar" type="TextureProgress" parent="Player/CanvasLayer3"]
+margin_left = 16.0
+margin_top = 6.0
+margin_right = 148.0
+margin_bottom = 80.0
+rect_scale = Vector2( 1.63767, 1.42312 )
+value = 100.0
+texture_under = ExtResource( 57 )
+texture_progress = ExtResource( 56 )
+script = ExtResource( 58 )
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="Player"]
+layer = 19
+visible = false
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+position = Vector2( 125, 418 )
+scale = Vector2( 1.4127, 1.59375 )
+z_index = 37
+normal = ExtResource( 42 )
+action = "left"
+visibility_mode = 1
+
+[node name="TouchScreenButton3" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+position = Vector2( 575, 412 )
+scale = Vector2( 0.294118, 0.296875 )
+z_index = 37
+normal = ExtResource( 53 )
+action = "jump"
+visibility_mode = 1
+
+[node name="TouchScreenButton4" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+position = Vector2( 753, 408 )
+scale = Vector2( 0.294118, 0.296875 )
+z_index = 37
+normal = ExtResource( 54 )
+action = "attack"
+visibility_mode = 1
+
+[node name="TouchScreenButton2" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+position = Vector2( 270, 421 )
+scale = Vector2( 1.4375, 1.48438 )
+z_index = 37
+normal = ExtResource( 41 )
+action = "right"
+visibility_mode = 1
+
+[node name="Zombie_01" parent="." instance=ExtResource( 55 )]
+position = Vector2( 922, 215 )
+
+[node name="Zombie_02" parent="." instance=ExtResource( 55 )]
+position = Vector2( 1287, 119 )
+
+[node name="Zombie_03" parent="." instance=ExtResource( 55 )]
+position = Vector2( 233, 311 )
+
+[node name="Zombie_04" parent="." instance=ExtResource( 55 )]
+position = Vector2( 233, 195 )
+
+[node name="Sols" type="TileMap" parent="."]
+position = Vector2( 0, 3 )
+z_index = -7
+tile_set = SubResource( 22 )
+format = 1
+tile_data = PoolIntArray( -327684, 0, 0, -327682, 2, 0, -196612, 3, 0, -196610, 5, 0, -131074, 5, 0, -65540, 3, 0, -65538, 5, 0, 65532, 3, 0, 65534, 5, 0, 196604, 3, 0, 196606, 5, 0, 327676, 3, 0, 327678, 5, 0, 458748, 3, 0, 458750, 5, 0, 393230, 0, 0, 393232, 1, 0, 393234, 1, 0, 393236, 1, 0, 393238, 2, 0, 393243, 0, 0, 393245, 1, 0, 393247, 1, 0, 393249, 1, 0, 393251, 1, 0, 393253, 1, 0, 393255, 2, 0, 393259, 0, 0, 393261, 2, 0, 589820, 3, 0, 589822, 9, 0, 524288, 1, 0, 524290, 1, 0, 524292, 1, 0, 524294, 1, 0, 524296, 1, 0, 524298, 1, 0, 524300, 6, 0, 524302, 7, 0, 524304, 4, 0, 524306, 4, 0, 524308, 4, 0, 524310, 5, 0, 524315, 3, 0, 524317, 4, 0, 524319, 4, 0, 524321, 4, 0, 524323, 4, 0, 524325, 4, 0, 524327, 5, 0, 524331, 3, 0, 524333, 5, 0, 720892, 3, 0, 720894, 4, 0, 655360, 4, 0, 655362, 4, 0, 655364, 4, 0, 655366, 4, 0, 655368, 4, 0, 655370, 4, 0, 655372, 4, 0, 655374, 4, 0, 655376, 4, 0, 655378, 4, 0, 655380, 4, 0, 655382, 5, 0, 655387, 3, 0, 655389, 4, 0, 655391, 4, 0, 655393, 4, 0, 655395, 4, 0, 655397, 4, 0, 655399, 5, 0, 655403, 3, 0, 655405, 5, 0, 851964, 11, 0, 851966, 8, 0, 786432, 8, 0, 786434, 8, 0, 786436, 8, 0, 786438, 8, 0, 786440, 8, 0, 786442, 8, 0, 786444, 8, 0, 786446, 8, 0, 786448, 8, 0, 786450, 8, 0, 786452, 8, 0, 786454, 12, 0, 786459, 11, 0, 786461, 8, 0, 786463, 8, 0, 786465, 8, 0, 786467, 8, 0, 786469, 8, 0, 786471, 12, 0, 786475, 11, 0, 786477, 12, 0, 1114180, 0, 0, 1114182, 1, 0, 1114184, 1, 0, 1114186, 1, 0, 1114188, 1, 0, 1114190, 1, 0, 1114192, 2, 0, 1114195, 0, 0, 1114197, 2, 0, 1114214, 0, 0, 1114216, 2, 0, 1245247, 0, 0, 1245249, 2, 0, 1245252, 3, 0, 1245254, 4, 0, 1245256, 4, 0, 1245258, 4, 0, 1245260, 4, 0, 1245262, 4, 0, 1245264, 5, 0, 1245267, 3, 0, 1245269, 5, 0, 1245286, 3, 0, 1245288, 5, 0, 1376314, 0, 0, 1376316, 2, 0, 1376319, 3, 0, 1376321, 5, 0, 1376324, 3, 0, 1376326, 4, 0, 1376328, 4, 0, 1376330, 4, 0, 1376332, 4, 0, 1376334, 4, 0, 1376336, 5, 0, 1376339, 3, 0, 1376341, 9, 0, 1376343, 10, 0, 1376345, 1, 0, 1376347, 1, 0, 1376349, 1, 0, 1376351, 1, 0, 1376352, 1, 0, 1376353, 1, 0, 1376354, 1, 0, 1376356, 6, 0, 1376358, 7, 0, 1376360, 5, 0, 1507381, 0, 0, 1507383, 2, 0, 1507386, 3, 0, 1507388, 5, 0, 1507391, 3, 0, 1507393, 5, 0, 1507396, 11, 0, 1507398, 8, 0, 1507400, 8, 0, 1507402, 8, 0, 1507404, 8, 0, 1507406, 8, 0, 1507408, 12, 0, 1507411, 3, 0, 1507413, 4, 0, 1507415, 4, 0, 1507417, 4, 0, 1507419, 4, 0, 1507421, 4, 0, 1507423, 4, 0, 1507424, 4, 0, 1507425, 4, 0, 1507426, 4, 0, 1507428, 4, 0, 1507430, 4, 0, 1507432, 5, 0, 1638448, 0, 0, 1638450, 2, 0, 1638453, 3, 0, 1638455, 5, 0, 1638458, 3, 0, 1638460, 5, 0, 1638463, 11, 0, 1638465, 12, 0, 1638483, 3, 0, 1638485, 4, 0, 1638487, 4, 0, 1638489, 4, 0, 1638491, 4, 0, 1638493, 4, 0, 1638495, 4, 0, 1638496, 4, 0, 1638497, 4, 0, 1638498, 4, 0, 1638500, 4, 0, 1638502, 4, 0, 1638504, 5, 0, 1769520, 3, 0, 1769522, 5, 0, 1769525, 3, 0, 1769527, 5, 0, 1769530, 11, 0, 1769532, 12, 0, 1769555, 11, 0, 1769557, 8, 0, 1769559, 8, 0, 1769561, 8, 0, 1769563, 8, 0, 1769565, 8, 0, 1769567, 8, 0, 1769568, 8, 0, 1769569, 8, 0, 1769570, 8, 0, 1769572, 8, 0, 1769574, 8, 0, 1769576, 12, 0, 1900592, 3, 0, 1900594, 5, 0, 1900597, 11, 0, 1900599, 12, 0, 2031664, 11, 0, 2031666, 12, 0 )
+
+[node name="Décos" type="TileMap" parent="."]
+tile_set = SubResource( 25 )
+format = 1
+tile_data = PoolIntArray( -524293, 2, 0, 196623, 2, 0 )
