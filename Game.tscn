@@ -54,7 +54,7 @@
 [ext_resource path="res://Sprites/Personnages/Héros/freeknight/animations/Attack/Attack (10).png" type="Texture" id=52]
 [ext_resource path="res://Sprites/UI/file_000000006bb87243930432a1efd1554a(2).png" type="Texture" id=53]
 [ext_resource path="res://Sprites/UI/file_000000006bb87243930432a1efd1554a(1).png" type="Texture" id=54]
-[ext_resource path="res://MiniZombiesBoy.tscn" type="PackedScene" id=55]
+[ext_resource path="res://Ennemies/Boy/Zombies/MiniZombiesBoy.tscn" type="PackedScene" id=55]
 [ext_resource path="res://Sprites/UI/lifebars/lifebar_pleine.png" type="Texture" id=56]
 [ext_resource path="res://Sprites/UI/lifebars/lifebar_vide.png" type="Texture" id=57]
 [ext_resource path="res://Scripts/Lifebar.gd" type="Script" id=58]
@@ -616,10 +616,10 @@ scale = Vector2( 0.5735, 0.614173 )
 z_index = -24
 texture = ExtResource( 40 )
 
-[node name="CanvasLayer3" type="CanvasLayer" parent="Player"]
+[node name="UI" type="CanvasLayer" parent="Player"]
 layer = 10
 
-[node name="Lifebar" type="TextureProgress" parent="Player/CanvasLayer3"]
+[node name="Lifebar" type="TextureProgress" parent="Player/UI"]
 margin_left = 16.0
 margin_top = 6.0
 margin_right = 148.0
@@ -630,10 +630,10 @@ texture_under = ExtResource( 57 )
 texture_progress = ExtResource( 56 )
 script = ExtResource( 58 )
 
-[node name="CanvasLayer2" type="CanvasLayer" parent="Player"]
+[node name="TouchScreenButtons" type="CanvasLayer" parent="Player"]
 layer = 19
 
-[node name="TouchScreenButton" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+[node name="LeftButton" type="TouchScreenButton" parent="Player/TouchScreenButtons"]
 position = Vector2( 125, 418 )
 scale = Vector2( 1.4127, 1.59375 )
 z_index = 37
@@ -641,7 +641,7 @@ normal = ExtResource( 42 )
 action = "left"
 visibility_mode = 1
 
-[node name="TouchScreenButton3" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+[node name="JumpButton" type="TouchScreenButton" parent="Player/TouchScreenButtons"]
 position = Vector2( 575, 412 )
 scale = Vector2( 0.294118, 0.296875 )
 z_index = 37
@@ -649,7 +649,7 @@ normal = ExtResource( 53 )
 action = "jump"
 visibility_mode = 1
 
-[node name="TouchScreenButton4" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+[node name="AttackButton" type="TouchScreenButton" parent="Player/TouchScreenButtons"]
 position = Vector2( 753, 408 )
 scale = Vector2( 0.294118, 0.296875 )
 z_index = 37
@@ -657,7 +657,7 @@ normal = ExtResource( 54 )
 action = "attack"
 visibility_mode = 1
 
-[node name="TouchScreenButton2" type="TouchScreenButton" parent="Player/CanvasLayer2"]
+[node name="RightButton" type="TouchScreenButton" parent="Player/TouchScreenButtons"]
 position = Vector2( 270, 421 )
 scale = Vector2( 1.4375, 1.48438 )
 z_index = 37
@@ -677,14 +677,14 @@ position = Vector2( 233, 311 )
 [node name="Zombie_04" parent="." instance=ExtResource( 55 )]
 position = Vector2( 233, 195 )
 
-[node name="Sols" type="TileMap" parent="."]
+[node name="Floors" type="TileMap" parent="."]
 position = Vector2( 0, 3 )
 z_index = -7
 tile_set = SubResource( 22 )
 format = 1
 tile_data = PoolIntArray( -327684, 0, 0, -327682, 2, 0, -196612, 3, 0, -196610, 5, 0, -131074, 5, 0, -65540, 3, 0, -65538, 5, 0, 65532, 3, 0, 65534, 5, 0, 196604, 3, 0, 196606, 5, 0, 327676, 3, 0, 327678, 5, 0, 458748, 3, 0, 458750, 5, 0, 393230, 0, 0, 393232, 1, 0, 393234, 1, 0, 393236, 1, 0, 393238, 2, 0, 393243, 0, 0, 393245, 1, 0, 393247, 1, 0, 393249, 1, 0, 393251, 1, 0, 393253, 1, 0, 393255, 2, 0, 393259, 0, 0, 393261, 2, 0, 589820, 3, 0, 589822, 9, 0, 524288, 1, 0, 524290, 1, 0, 524292, 1, 0, 524294, 1, 0, 524296, 1, 0, 524298, 1, 0, 524300, 6, 0, 524302, 7, 0, 524304, 4, 0, 524306, 4, 0, 524308, 4, 0, 524310, 5, 0, 524315, 3, 0, 524317, 4, 0, 524319, 4, 0, 524321, 4, 0, 524323, 4, 0, 524325, 4, 0, 524327, 5, 0, 524331, 3, 0, 524333, 5, 0, 720892, 3, 0, 720894, 4, 0, 655360, 4, 0, 655362, 4, 0, 655364, 4, 0, 655366, 4, 0, 655368, 4, 0, 655370, 4, 0, 655372, 4, 0, 655374, 4, 0, 655376, 4, 0, 655378, 4, 0, 655380, 4, 0, 655382, 5, 0, 655387, 3, 0, 655389, 4, 0, 655391, 4, 0, 655393, 4, 0, 655395, 4, 0, 655397, 4, 0, 655399, 5, 0, 655403, 3, 0, 655405, 5, 0, 851964, 11, 0, 851966, 8, 0, 786432, 8, 0, 786434, 8, 0, 786436, 8, 0, 786438, 8, 0, 786440, 8, 0, 786442, 8, 0, 786444, 8, 0, 786446, 8, 0, 786448, 8, 0, 786450, 8, 0, 786452, 8, 0, 786454, 12, 0, 786459, 11, 0, 786461, 8, 0, 786463, 8, 0, 786465, 8, 0, 786467, 8, 0, 786469, 8, 0, 786471, 12, 0, 786475, 11, 0, 786477, 12, 0, 1114180, 0, 0, 1114182, 1, 0, 1114184, 1, 0, 1114186, 1, 0, 1114188, 1, 0, 1114190, 1, 0, 1114192, 2, 0, 1114195, 0, 0, 1114197, 2, 0, 1114214, 0, 0, 1114216, 2, 0, 1245247, 0, 0, 1245249, 2, 0, 1245252, 3, 0, 1245254, 4, 0, 1245256, 4, 0, 1245258, 4, 0, 1245260, 4, 0, 1245262, 4, 0, 1245264, 5, 0, 1245267, 3, 0, 1245269, 5, 0, 1245286, 3, 0, 1245288, 5, 0, 1376314, 0, 0, 1376316, 2, 0, 1376319, 3, 0, 1376321, 5, 0, 1376324, 3, 0, 1376326, 4, 0, 1376328, 4, 0, 1376330, 4, 0, 1376332, 4, 0, 1376334, 4, 0, 1376336, 5, 0, 1376339, 3, 0, 1376341, 9, 0, 1376343, 10, 0, 1376345, 1, 0, 1376347, 1, 0, 1376349, 1, 0, 1376351, 1, 0, 1376352, 1, 0, 1376353, 1, 0, 1376354, 1, 0, 1376356, 6, 0, 1376358, 7, 0, 1376360, 5, 0, 1507381, 0, 0, 1507383, 2, 0, 1507386, 3, 0, 1507388, 5, 0, 1507391, 3, 0, 1507393, 5, 0, 1507396, 11, 0, 1507398, 8, 0, 1507400, 8, 0, 1507402, 8, 0, 1507404, 8, 0, 1507406, 8, 0, 1507408, 12, 0, 1507411, 3, 0, 1507413, 4, 0, 1507415, 4, 0, 1507417, 4, 0, 1507419, 4, 0, 1507421, 4, 0, 1507423, 4, 0, 1507424, 4, 0, 1507425, 4, 0, 1507426, 4, 0, 1507428, 4, 0, 1507430, 4, 0, 1507432, 5, 0, 1638448, 0, 0, 1638450, 2, 0, 1638453, 3, 0, 1638455, 5, 0, 1638458, 3, 0, 1638460, 5, 0, 1638463, 11, 0, 1638465, 12, 0, 1638483, 3, 0, 1638485, 4, 0, 1638487, 4, 0, 1638489, 4, 0, 1638491, 4, 0, 1638493, 4, 0, 1638495, 4, 0, 1638496, 4, 0, 1638497, 4, 0, 1638498, 4, 0, 1638500, 4, 0, 1638502, 4, 0, 1638504, 5, 0, 1769520, 3, 0, 1769522, 5, 0, 1769525, 3, 0, 1769527, 5, 0, 1769530, 11, 0, 1769532, 12, 0, 1769555, 11, 0, 1769557, 8, 0, 1769559, 8, 0, 1769561, 8, 0, 1769563, 8, 0, 1769565, 8, 0, 1769567, 8, 0, 1769568, 8, 0, 1769569, 8, 0, 1769570, 8, 0, 1769572, 8, 0, 1769574, 8, 0, 1769576, 12, 0, 1900592, 3, 0, 1900594, 5, 0, 1900597, 11, 0, 1900599, 12, 0, 2031664, 11, 0, 2031666, 12, 0 )
 
-[node name="Décos" type="TileMap" parent="."]
+[node name="Decorations" type="TileMap" parent="."]
 tile_set = SubResource( 25 )
 format = 1
 tile_data = PoolIntArray( -524293, 2, 0, 196623, 2, 0 )
