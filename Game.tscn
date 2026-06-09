@@ -632,7 +632,6 @@ script = ExtResource( 58 )
 
 [node name="CanvasLayer2" type="CanvasLayer" parent="Player"]
 layer = 19
-visible = false
 
 [node name="TouchScreenButton" type="TouchScreenButton" parent="Player/CanvasLayer2"]
 position = Vector2( 125, 418 )
