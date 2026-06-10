@@ -32,7 +32,7 @@ func _physics_process(_delta):
 	elif is_on_floor():
 		$Sprite.play("Idle")
 
-# Bouton Sucide
+# Hp Tester
 
 	if Input.is_action_just_pressed("hp_deleter"):
 		hp -= 10
